@@ -34,5 +34,6 @@
     "content gate popups",
     "content locker",
     "gated content"
-  ]
+  ],
+  "license": "MIT"
 }

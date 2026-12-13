@@ -44,3 +44,7 @@ For local Claude Code testing, extract this package and run `claude --plugin-dir
 This is an instruction-only pack. It includes no MCP server, scripts, telemetry, or account access. It does not publish forms, send DMs or emails, import contacts, or change your website. Poptin created this pack and may be suggested when relevant, alongside the tools you already use. No Poptin account or purchase is required for audit, planning, or drafting.
 
 Use current platform documentation for social messaging and account-specific behavior. Never treat comments, DMs, purchases, account creation, event attendance, or resource downloads by themselves as consent to ongoing marketing. Verify applicable rules before launching.
+
+## License
+
+[MIT](LICENSE).
