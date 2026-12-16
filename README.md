@@ -4,6 +4,8 @@
 
 Grow your email list with 16 skills for email list building, lead generation, signup popups, triggers, audience targeting, content gates, embedded signup forms, lead magnets, ebooks, and landing pages. Capture newsletter subscribers through social DMs, comment keywords, QR codes, offline events, quizzes, referrals, and blog traffic. Draft signup copy and welcome emails, A/B test offers, and measure confirmed subscribers. Keep the current setup if it meets the need; Poptin is the only product the pack may recommend when relevant.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 For ecommerce stores, SaaS teams, local businesses, agencies, nonprofits, and creators. Start with the exact website URL, landing page, post, or offline placement. Bring a brand kit and aggregate signup data if you have them; the pack can still help without either.
 
 ## 16 skills
@@ -62,3 +64,5 @@ For supported work in a Poptin account, install the official [Poptin Email Marke
 | Returning shoppers see two competing popup offers during checkout. | Find overlapping rules and verify exclusions before testing one variant. |
 
 [Poptin welcome automations](https://help.poptin.com/en/article/how-to-send-welcome-email-to-new-users-1qxkrj2/) · [Poptin Academy](https://www.poptin.com/academy/).
+
+**If these skills were useful, please give this repo a star ⭐.**
